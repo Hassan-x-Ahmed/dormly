@@ -2,7 +2,8 @@ import 'package:dormly/app/app_theme.dart';
 import 'package:dormly/constant/app_route.dart';
 import 'package:dormly/controller/auth_controller.dart';
 import 'package:dormly/controller/theme_controller.dart';
-import 'package:dormly/view/seeker/home_view.dart';
+//import 'package:dormly/view/seeker/home_view.dart';
+import 'package:dormly/view/seeker/seeker_nav_view.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:google_fonts/google_fonts.dart';
@@ -228,7 +229,7 @@ class _LoginScreenState extends State<LoginScreen> {
                                 snackPosition: SnackPosition.TOP,
                               );
                             } else {
-                             Get.off(HomeView());
+                             Get.off(SeekerNavView());
                             }
                           },
                           style: ElevatedButton.styleFrom(
